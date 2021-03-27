@@ -22,8 +22,8 @@ This page creates a new song
 * `GET /track/create`
 * `POST /track/create`
 
-### /:id
-This page displays a specific song the user has created
-* `GET /user/:id`
-* `DELETE /user/:id`
-* `PUT /user/:id`
+### /:song-name
+This page displays a specific song from a user
+* `GET /user/:song-name`
+* `DELETE /user/:song-name`
+* `PUT /user/:song-name`
