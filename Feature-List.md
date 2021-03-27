@@ -2,35 +2,38 @@
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in.
-* Logged in users are directed to their profile page which displays their fauxstory.
-* Logged out users are directed to a page displaying several recent fauxstory.
-* Superheroes can verify your accounts with password/riddle/etc
+* Logged in users are directed to their feed page.
+* Logged out users are directed to a page displaying general feeds and no following section.
 
 ## Hosting on Heroku
 
 ## 4 Features
 
-### Stories
-* Logged in users can create/add fauxstories
-* Logged in users can edit their fauxstories
-* All users can view a sampling of recent fauxstories
-* Logged in users can add images/gifs/videos/links to their fauxstories
+### Songs
+* Logged in users can add/upload songs
+* Logged in users can edit their song info
+* Logged in users can delete their song
+* All users can view a sampling of recent song uploads by registered users
+* All users can play songs on the site
 
-### Commenting
-* Logged in users can post fauxcomments on fauxstories.
-* Logged in users can edit and delete their own fauxcomments.
-* All users can view fauxcomments on fauxstories.
-* Logged in users can fauxcomment on another user's fauxcomment
+### Comments
+* Logged in users can post comments on any song.
+* Logged in users can edit and delete their own comments.
+* All users can view comments on songs.
 
-### Follows and feed
-* Logged in users can follow other registered users
-* User's feed has a list of stories from users they're following
-* User's feed can be sorted by most recent or most popular or random
+### Playing songs continuously (progress bar)
+* Clicking on the song's icon will play it on the progress bar on the bottom
+* Changing the application's components will not interfere with the progress bar playing music
+* Clicking another song's icon will replace the current song playing on the progress bar
+* The progress bar will have the song image, title, artist, album, play/pause button
 
-### Likes
-* Logged in users can clap other user's comments
-* Logged in users can remove their own fauxclap from fauxcomments and fauxstories.
-* All users can see how many users have fauxclapped a fauxstory or fauxcomment.
+### User Pages
+* A logged in user has a profile page that includes the following:
+   * Profile picture they uploaded (a default one is provided)
+   * Name, email and bio
+   * Songs the user has uploaded in a list format
+   * People the user is following
+
 
 ## A production README file for your GitHub repository containing
 * Brief explanation of what the app is and does
@@ -42,17 +45,22 @@
 * Code snippets to highlight the best code
 
 ## Bonus Features
-### Topics/categories
-* Clicking on a category lists all articles that have that category tag
-* Search for specific category, will lists all articles that fall under that category
-* 15 Large Categories - BONUS: subcategories
-* Current Medium categories apply, in addition to:
-* Examples( Civilian Thoughts, Spouses of Superpeople, Games/Sports (Team strengths reversed))
-### Bookmarks
-* User can create/delete folders for their bookmarks including general bucket
-* User can rename folders for their bookmarks
-* User can add/remove articles to these folders or general bucket
-* User can rename bookmark for organization purposes
-### Classified for Superheroes/Supervillians
-* Articles can be marked as classified requiring superuser login to view
-* Only superusers can access classified articles, not normal users
+### Playlists
+* A logged in user can create a playlist with a custom name
+* A song upload form will ask if the song should be added to an existing playlist
+* A playlist can be added to a user's profile for easy access
+* A logged in user can add another user's playlist to their liked playlist
+### Wave Forms
+* The top 15% of the application has a wave design that shows the playing song's dynamics
+* The wave bars will color in when the song has reached that part of the wave form
+* Pausing the song will stop the wave form from continuing coloring
+### Followers
+* Logged in users can follow other registered users
+* User's feed has a list of songs from users they're following
+* User's feed can be sorted by most recent or most popular or random
+### Genre
+* Clicking on a genre lists all songs that have that genre tag
+* Search for specific genre, will lists all songs that fall under that category
+### Likes
+* Logged in users can like and remove their like on other user's songs
+* All users can see how many users have liked a song
