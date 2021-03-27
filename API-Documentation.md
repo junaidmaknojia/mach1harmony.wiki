@@ -10,7 +10,7 @@ A logged in user can view any and create/update/delete their own song
 
 # Comments
 A logged in user may view/create/update/delete comments on a song without causing a refresh/redirect.
-* `GET /api/stories/:id/comments`
-* `POST /api/stories/:id/comments`
-* `DELETE /api/stories/:id/comments/:id`
-* `PUT /api/stories/:id/comments/:id`
+* `GET /api/songs/:song-name/comments`
+* `POST /api/songs/:song-name/comments`
+* `DELETE /api/songs/:song-name/comments/:id`
+* `PUT /api/songs/:song-name/comments/:id`
