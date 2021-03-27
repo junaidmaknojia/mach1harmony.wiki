@@ -20,8 +20,8 @@
       * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password), so that I can try again without needing to refill forms I entered valid data into.
 
 ## Viewable Features
-* As a logged out user, I want to be able to view stories
-* As a logged out user, I want to be able to view comments on users' stories
+* As a logged out user, I want to be able to view songs
+* As a logged out user, I want to be able to view comments on users' songs
 * As a logged out user, I want to be able to view a user's followers
    * By clicking on the <followers> button on the user's home page
 
@@ -29,30 +29,38 @@
 ## Log Out 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
    * While on any page of the site:
-      * I can log out of my account and be redirected to a page displaying recent stories, so that I can easily log out to keep my information secure.
-## Stories
-* As a logged in user, I want to be able to create a new story from my profile or home page via a create page.
-   * When I'm on the new story page
-      * It has text fields for the title and the content of the story
-      * It has a submit button to publish the story
-* As a logged in user, I want to be able to edit or delete a story from the list of my stories page.
-   * When I'm on my stories page
-      * There are edit and delete buttons for each of my stories on the right side
+      * I can log out of my account and stay on the page with limited functionality, so that I can easily log out to keep my information secure.
+## Songs
+* As a logged in user, I want to be able to create a new song from my profile or home page via a create page.
+   * When I'm on the new song page
+      * It has text fields for the title, artist, album, year, file upload, picture upload, and genre
+      * It has a submit button to publish the song
+* As a logged in user, I want to be able to edit or delete a song from the list of my songs page.
+   * When I'm on my profile page
+      * There are edit and delete buttons for each of my songs on the right side
    * When I'm on my edit story page
-      * It has text fields for the title and the content of the story are pre-filled with existing content
-      * It has a submit button to publish the story
-* As a logged in user, I want to be able to see all the recent or popular stories from the users I'm following on my home page.
+      * It has text fields for the title, artist, album, year, file upload, picture upload, and genre that are pre-filled with existing content
+      * It has a submit button to publish the song
+* As a logged in user, I want to be able to see all the recent or popular songs from the users I'm following on my home page.
    * When I'm on my home page
       * There is a nav bar
-      * The top left section of the body has popular and recent articles of my followers
+      * The top left section of the body has popular and recent songs of my followers
       * The top right section of the body has icons of my followers linking to their home page
-      * The middle body section has trending stories
+      * The middle body section has trending songs
+
+## Song Progress Bar
+* As a logged in/out user, I want to be able to play a song on the site
+   * When I click the song's icon, it will add itself to the progress bar and play it
+   * When I click the pause/play button on the progress bar, the song will do so accordingly
+      * The progress bar will have the song icon, title, artist, and album
+   * When I move to another page of the application, the progress bar should remain on the bottom of the screen
+      * The progress bar will continue to play the song when going between sites
 
 ## Comments
-* As a logged in user, I want to be able to view comments on another user's stories.
+* As a logged in user, I want to be able to view comments on another user's songs.
    * When I click the comments button on the user's story to open up the comments side pane
-* As a logged in user, I want to be able to add/edit/delete my comment on another user's story.
-   * When I am viewing a user's story
+* As a logged in user, I want to be able to add/edit/delete my comment on another user's song.
+   * When I am viewing a user's song
       * The comments and the option to add/edit/delete my comment shows up on the side pane
 
 ## Follows & Feed
@@ -61,7 +69,7 @@
    * By clicking on the <followers> button on the user's home page
 
 ## Likes 
-* As a logged in user, I want to be able to toggle like/unlike other users' stories
+* As a logged in user, I want to be able to toggle like/unlike other users' songs
 * As a logged in user, I want to be able to toggle like/unlike other users' comments
 
 # Demo User
