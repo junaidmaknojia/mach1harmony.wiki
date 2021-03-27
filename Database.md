@@ -1,3 +1,3 @@
 The working database schema:
 
-![](https://github.com/junaidmaknojia/react-project/blob/7865ffb14c74ded88667a475c89fda21da289c28/frontend/public/images/Mach1Harmony%20DB%20Schema.png)
+![](https://github.com/junaidmaknojia/react-project/blob/c26383c6746c1580fc6ef57b42295bcb9813069a/frontend/public/images/Mach1Harmony%20DB%20Schema.png)
