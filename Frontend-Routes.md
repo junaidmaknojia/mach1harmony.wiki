@@ -19,8 +19,8 @@ This page displays the user's profile page
 
 ### /create
 This page creates a new song
-* `GET /track/create`
-* `POST /track/create`
+* `GET /song/create`
+* `POST /song/create`
 
 ### /:song-name
 This page displays a specific song from a user
