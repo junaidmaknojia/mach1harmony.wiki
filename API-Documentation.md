@@ -1,7 +1,7 @@
 ## This web app uses the following API routes:
 
 # User
-A logged in user can see his/her own profile page
+A logged in/ logged out user can see a user's profile page, including their own
 * `GET /api/username/songs`
 
 # Song
