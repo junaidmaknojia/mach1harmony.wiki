@@ -2,7 +2,7 @@
 
 # User
 A logged in/ logged out user can see a user's profile page, including their own
-* `GET /api/username/songs`
+* `GET /api/username`
 
 # Song
 A logged in user can view any and create/update/delete their own song
