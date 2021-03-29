@@ -21,3 +21,28 @@ A logged in user may view/create/update/delete their own comments on a song with
 * `POST /create`
 * `DELETE /:id`
 * `PUT /:id`
+
+
+
+## /users
+- `GET /:id` get user by Id
+- `POST /` create a new user
+- `PUT /:id` edit user profile
+- `DELETE /:id` delete user
+
+## /songs
+- `GET /:song-name`
+- `GET /create`
+- `POST /create`
+- `PUT /:song-name`
+- `DELETE /:song-name`
+
+## /comments
+- `POST /`
+- `PUT /:id`
+- `DELETE /:id`
+
+## /session
+- `GET /`
+- `POST /`
+- `DELETE /`
