@@ -2,20 +2,23 @@
 
 # User
 A logged in/ logged out user can see a user's profile page, including their own
-* `GET /api/username`
+## `/api/:username`
+* `GET /`
 
 # Songs
 A logged in user can view any and create/update/delete their own song
-* `GET /songs/:song-name`
+## `/:username/songs`
+* `GET /:song-name`
 * `GET /create`
 * `POST /create`
 * `GET /edit/:song-name`
 * `PUT /edit/:song-name`
-* `DELETE /songs/:song-name`
+* `DELETE /:song-name`
 
 # Comments
 A logged in user may view/create/update/delete their own comments on a song without causing a refresh/redirect.
-* `GET /api/songs/:song-name/comments`
-* `POST /api/songs/:song-name/comments`
-* `DELETE /api/songs/:song-name/comments/:id`
-* `PUT /api/songs/:song-name/comments/:id`
+## `/:username/songs/:song-name/comments`
+* `GET /`
+* `POST /create`
+* `DELETE /:id`
+* `PUT /:id`
