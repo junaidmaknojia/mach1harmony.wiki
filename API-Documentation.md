@@ -18,7 +18,6 @@ A logged in user can view any and create/update/delete their own song
 # Comments
 A logged in user may view/create/update/delete their own comments on a song without causing a refresh/redirect.
 ## `/:username/songs/:song-name/comments`
-* `GET /`
 * `POST /create`
 * `DELETE /:id`
 * `PUT /:id`
