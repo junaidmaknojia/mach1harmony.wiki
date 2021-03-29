@@ -1,5 +1,30 @@
 # Frontend
 
+### Homepage
+Navbar Component
+
+Trending
+
+Following
+
+
+### Profile Page
+Navbar Component
+
+List of Songs
+
+Followers
+
+
+### Song Page
+Navbar Component
+
+Song Info
+
+Song Comments
+
+Artist Profile
+
 ## /login
 ### Log in page
 This page displays a log in form
